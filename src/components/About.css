@@ -1,0 +1,106 @@
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  align-items: start;
+}
+
+.about-text p {
+  color: var(--text-muted);
+  margin-bottom: 1.2rem;
+  line-height: 1.8;
+}
+
+.about-info {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+.about-info-row {
+  display: flex;
+  gap: 1rem;
+  align-items: baseline;
+  font-size: 0.85rem;
+}
+.about-info-label {
+  color: var(--accent);
+  font-size: 0.7rem;
+  min-width: 70px;
+  letter-spacing: 0.05em;
+}
+.about-info-value {
+  color: var(--text-muted);
+  word-break: break-all;
+}
+
+.about-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 2rem;
+  position: relative;
+  overflow: hidden;
+}
+.about-card-accent {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
+}
+.about-card-top {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+}
+.about-edu-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+.about-edu-degree {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--text);
+}
+.about-edu-school {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+.about-edu-year {
+  color: var(--accent);
+  font-size: 0.7rem;
+  margin-top: 0.2rem;
+}
+
+.about-divider {
+  height: 1px;
+  background: var(--border);
+  margin: 1.5rem 0;
+}
+
+.about-methodology {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.about-tag {
+  padding: 0.35rem 0.75rem;
+  border: 1px solid var(--accent2);
+  border-radius: 3px;
+  font-size: 0.7rem;
+  color: var(--accent2);
+  letter-spacing: 0.05em;
+}
+
+@media (max-width: 768px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+}
